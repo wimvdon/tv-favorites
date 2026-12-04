@@ -1,0 +1,39 @@
+OK	start	opens	shows No favorites yet after 7 s	start-opens.png
+OK	start	explains	shows share shows after 5 s	start-explains.png
+OK	start	settings-button	shows Settings after 5 s	start-settings-button.png
+OK	settings	open	selected Settings	settings-open.png
+OK	settings	page	shows Streaming apps after 5 s	settings-page.png
+OK	settings	no-sync	shows available in this build after 4 s	settings-no-sync.png
+OK	settings	rows-entry	shows Home screen rows after 4 s	settings-rows-entry.png
+OK	settings	services	selected Streaming apps	settings-services.png
+OK	settings	services-list	shows App not found on this TV after 4 s	settings-services-list.png
+OK	settings	override	selected VRT MAX	settings-override.png
+OK	settings	override-dialog	shows Automatic after 5 s	settings-override-dialog.png
+OK	settings	dialog-closed	shows App not found on this TV after 5 s	settings-dialog-closed.png
+OK	settings	back-to-settings	shows Home screen rows after 4 s	settings-back-to-settings.png
+OK	settings	rows	selected Home screen rows	settings-rows.png
+OK	settings	rows-page	shows Android asks once for each row after 4 s	settings-rows-page.png
+OK	settings	back-to-home	shows No favorites yet after 4 s	settings-back-to-home.png
+OK	dutch	opens	shows Nog geen favorieten after 4 s	dutch-opens.png
+OK	dutch	explains	shows deel daarna series after 4 s	dutch-explains.png
+OK	dutch	settings	selected Instellingen	dutch-settings.png
+OK	dutch	page	shows Streamingapps after 4 s	dutch-page.png
+OK	rows	first-card	shows Test Show One after 5 s	rows-first-card.png
+OK	rows	service-row	shows VRT MAX after 4 s	rows-service-row.png
+OK	rows	navigate	the remote reaches Test Show Two	rows-navigate.png
+OK	rows	vtm-row	shows VTM GO after 5 s	rows-vtm-row.png
+OK	rows	row-count	shows 1 favorite after 4 s	rows-row-count.png
+OK	rows	card-hint	shows Hold OK for options after 5 s	rows-card-hint.png
+OK	row-order	opens	shows Test Show One after 4 s	row-order-opens.png
+OK	row-order	settings	selected Settings	row-order-settings.png
+OK	row-order	row-order	selected Row order	row-order-row-order.png
+OK	row-order	page	shows Select a row, move it with after 4 s	row-order-page.png
+OK	row-order	counts	shows 2 favorites after 5 s	row-order-counts.png
+OK	row-order	count-one	shows 1 favorite after 4 s	row-order-count-one.png
+OK	row-order	picked-up	shows OK when done after 4 s	row-order-picked-up.png
+OK	row-order	stored	the new row order (VTM GO before VRT MAX) is saved	
+OK	large-text	opens	shows Test Show One after 4 s	large-text-opens.png
+OK	large-text	settings	selected Settings	large-text-settings.png
+OK	large-text	page	shows Streaming apps after 4 s	large-text-page.png
+OK	health	crashes	no crash or freeze in logcat	
+OK	health	running	the app still runs	
